@@ -1,0 +1,12 @@
+{
+  "engine": "gTTS",
+  "description": "Google Text-to-Speech 한국어 원본속도",
+  "settings": {
+    "lang": "ko",
+    "tld": "co.kr",
+    "slow": false,
+    "speed_factor": 1.0
+  },
+  "selected_sample": "gtts_Korea_speed_1.00_원본속도.mp3",
+  "notes": "Google 한국(.co.kr) TTS, 원본 속도(1.00x), 자연스러운 발음"
+}

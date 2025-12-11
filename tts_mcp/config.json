@@ -1,0 +1,48 @@
+{
+  "tts": {
+    "provider": "openai",
+    "voice": "alloy",
+    "model": "tts-1",
+    "speed": 1.0,
+    "format": "mp3"
+  },
+  "voices": {
+    "available": ["alloy", "echo", "fable", "onyx", "nova", "shimmer"],
+    "description": {
+      "alloy": "중성적, 균형잡힌 톤 (기본값)",
+      "echo": "남성적, 차분한 톤",
+      "fable": "영국식 억양, 내레이션에 적합",
+      "onyx": "깊고 낮은 남성 목소리",
+      "nova": "여성적, 활기찬 톤",
+      "shimmer": "여성적, 부드러운 톤"
+    }
+  },
+  "models": {
+    "available": ["tts-1", "tts-1-hd"],
+    "description": {
+      "tts-1": "표준 품질, 빠른 속도 (기본값)",
+      "tts-1-hd": "고품질, 느린 속도"
+    }
+  },
+  "formats": {
+    "available": ["mp3", "opus", "aac", "flac", "wav", "pcm"],
+    "description": {
+      "mp3": "범용 오디오 형식 (기본값)",
+      "opus": "스트리밍에 최적화",
+      "aac": "Apple 기기 호환",
+      "flac": "무손실 압축",
+      "wav": "무압축 원본",
+      "pcm": "원시 오디오 데이터"
+    }
+  },
+  "speed": {
+    "min": 0.25,
+    "max": 4.0,
+    "default": 1.0,
+    "description": "재생 속도 (0.25 ~ 4.0)"
+  },
+  "output": {
+    "directory": "./output",
+    "description": "출력 파일 저장 위치"
+  }
+}

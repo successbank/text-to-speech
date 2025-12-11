@@ -1,0 +1,572 @@
+{
+  "version": "1.0",
+  "generated": "2025-12-05T01:12:25.057Z",
+  "playerStyle": {
+    "left": "337px",
+    "top": "36px",
+    "width": "205px",
+    "height": "31px"
+  },
+  "coverPlayerStyle": {
+    "left": "360px",
+    "top": "79px",
+    "width": "205px",
+    "height": "31px"
+  },
+  "skinId": 13,
+  "mappings": [
+    {
+      "originalName": "1.mp3",
+      "hashFileName": "25b88763e961993e5900407c06ce4a64.mp3",
+      "targetPage": 1,
+      "duration": 0.681,
+      "position": "cover"
+    },
+    {
+      "originalName": "2-3.mp3",
+      "hashFileName": "ad9f5d3dc319d3351b496d978ab7fdbb.mp3",
+      "targetPage": 3,
+      "duration": 43.485,
+      "position": "right"
+    },
+    {
+      "originalName": "4-5.mp3",
+      "hashFileName": "6dc468b2a8c845d16a2b4a06868cce8a.mp3",
+      "targetPage": 5,
+      "duration": 26.865,
+      "position": "right"
+    },
+    {
+      "originalName": "6-7.mp3",
+      "hashFileName": "0521ccb81677a9421b48701a573cfb6b.mp3",
+      "targetPage": 7,
+      "duration": 24.039,
+      "position": "right"
+    },
+    {
+      "originalName": "8-9.mp3",
+      "hashFileName": "3819e0ce15466368b0432615abfec353.mp3",
+      "targetPage": 9,
+      "duration": 27.765,
+      "position": "right"
+    },
+    {
+      "originalName": "10-11.mp3",
+      "hashFileName": "be14ff7f5016272da5cab69badca932a.mp3",
+      "targetPage": 11,
+      "duration": 81.585,
+      "position": "right"
+    },
+    {
+      "originalName": "12-13.mp3",
+      "hashFileName": "f25630c2b0056740dc697434fb97d8ce.mp3",
+      "targetPage": 13,
+      "duration": 57.381,
+      "position": "right"
+    },
+    {
+      "originalName": "14-15.mp3",
+      "hashFileName": "a2585cfb0d5b7f27a0c0de9e8523e9d5.mp3",
+      "targetPage": 15,
+      "duration": 127.143,
+      "position": "right"
+    },
+    {
+      "originalName": "16-17.mp3",
+      "hashFileName": "851596d05fa4fd6c855197f51bdf3d29.mp3",
+      "targetPage": 17,
+      "duration": 14.883,
+      "position": "right"
+    },
+    {
+      "originalName": "18-19.mp3",
+      "hashFileName": "604cf72e6c0cfbb01a661c4d8d4e7628.mp3",
+      "targetPage": 19,
+      "duration": 27.591,
+      "position": "right"
+    },
+    {
+      "originalName": "20-21.mp3",
+      "hashFileName": "9c815aeebe217ec5539970f474c74fd5.mp3",
+      "targetPage": 21,
+      "duration": 17.589,
+      "position": "right"
+    },
+    {
+      "originalName": "22-23.mp3",
+      "hashFileName": "646e110855149dc68da453beddffac5f.mp3",
+      "targetPage": 23,
+      "duration": 33.951,
+      "position": "right"
+    },
+    {
+      "originalName": "24-25.mp3",
+      "hashFileName": "4d3d317e86a009347408c7d6a9ab493d.mp3",
+      "targetPage": 25,
+      "duration": 38.253,
+      "position": "right"
+    },
+    {
+      "originalName": "26-27.mp3",
+      "hashFileName": "a8b193c56300b719b6db94dde4fe17d8.mp3",
+      "targetPage": 27,
+      "duration": 6.105,
+      "position": "right"
+    },
+    {
+      "originalName": "28-29.mp3",
+      "hashFileName": "8366ff4f0874b30da81e655b278493fd.mp3",
+      "targetPage": 29,
+      "duration": 1.527,
+      "position": "right"
+    },
+    {
+      "originalName": "30-31.mp3",
+      "hashFileName": "5b4c1bb70f0136c25a77d8ac1cd48e0e.mp3",
+      "targetPage": 31,
+      "duration": 40.401,
+      "position": "right"
+    },
+    {
+      "originalName": "32-33.mp3",
+      "hashFileName": "befb5380b4eef0b7ea7baf978ebc9b4a.mp3",
+      "targetPage": 33,
+      "duration": 34.989,
+      "position": "right"
+    },
+    {
+      "originalName": "34-35.mp3",
+      "hashFileName": "0177eebad57b304f557e2925e84d2fad.mp3",
+      "targetPage": 35,
+      "duration": 28.599,
+      "position": "right"
+    },
+    {
+      "originalName": "36-37.mp3",
+      "hashFileName": "11ab6b90f8e6c613bbd4aac307451468.mp3",
+      "targetPage": 37,
+      "duration": 19.971,
+      "position": "right"
+    },
+    {
+      "originalName": "38-39.mp3",
+      "hashFileName": "af85eea69081dac67000d378270d4c75.mp3",
+      "targetPage": 39,
+      "duration": 32.397,
+      "position": "right"
+    },
+    {
+      "originalName": "40-41.mp3",
+      "hashFileName": "dcf3146945cc73b4a7d3d889653bd117.mp3",
+      "targetPage": 41,
+      "duration": 24.351,
+      "position": "right"
+    },
+    {
+      "originalName": "42-43.mp3",
+      "hashFileName": "3ab8a1aa848311851207fd6c2bb808d6.mp3",
+      "targetPage": 43,
+      "duration": 28.383,
+      "position": "right"
+    },
+    {
+      "originalName": "44-45.mp3",
+      "hashFileName": "11b2f98be8cbc1b126cf36cbaea95893.mp3",
+      "targetPage": 45,
+      "duration": 18.063,
+      "position": "right"
+    },
+    {
+      "originalName": "46-47.mp3",
+      "hashFileName": "c616110eeeb7507f75b1b755921bd3c1.mp3",
+      "targetPage": 47,
+      "duration": 24.195,
+      "position": "right"
+    },
+    {
+      "originalName": "48-49.mp3",
+      "hashFileName": "0f39baff5feca0e025250e86e1f4729d.mp3",
+      "targetPage": 49,
+      "duration": 21.735,
+      "position": "right"
+    },
+    {
+      "originalName": "50-51.mp3",
+      "hashFileName": "044d4edeb30d34434387eba8995f244a.mp3",
+      "targetPage": 51,
+      "duration": 26.913,
+      "position": "right"
+    },
+    {
+      "originalName": "52-53.mp3",
+      "hashFileName": "bc585b7c0c2d96584bbfcdd88349bb43.mp3",
+      "targetPage": 53,
+      "duration": 23.127,
+      "position": "right"
+    },
+    {
+      "originalName": "54-55.mp3",
+      "hashFileName": "cf72330ecfccea90ec927c38f395c8fd.mp3",
+      "targetPage": 55,
+      "duration": 22.425,
+      "position": "right"
+    },
+    {
+      "originalName": "56-57.mp3",
+      "hashFileName": "4701446c59cd1bc86b61ebd5d5f3566c.mp3",
+      "targetPage": 57,
+      "duration": 24.447,
+      "position": "right"
+    },
+    {
+      "originalName": "58-59.mp3",
+      "hashFileName": "611dda297e27e5c452fb2da2c6ac9fa3.mp3",
+      "targetPage": 59,
+      "duration": 8.121,
+      "position": "right"
+    },
+    {
+      "originalName": "60-61.mp3",
+      "hashFileName": "1b84f16f811f9a2dabcfaf82ccbaac37.mp3",
+      "targetPage": 61,
+      "duration": 19.479,
+      "position": "right"
+    },
+    {
+      "originalName": "62-63.mp3",
+      "hashFileName": "2f63531ac6d70ef4f26e6d6cc59f942a.mp3",
+      "targetPage": 63,
+      "duration": 40.131,
+      "position": "right"
+    },
+    {
+      "originalName": "64-65.mp3",
+      "hashFileName": "daf57de00ed83f98c4b46aa8f80225b4.mp3",
+      "targetPage": 65,
+      "duration": 38.607,
+      "position": "right"
+    },
+    {
+      "originalName": "66-67.mp3",
+      "hashFileName": "702be2b0e89e882c7de152b0c664f38e.mp3",
+      "targetPage": 67,
+      "duration": 48.141,
+      "position": "right"
+    },
+    {
+      "originalName": "68-69.mp3",
+      "hashFileName": "23da8dbe0bb8822c27a614eb09d05342.mp3",
+      "targetPage": 69,
+      "duration": 24.045,
+      "position": "right"
+    },
+    {
+      "originalName": "70-71.mp3",
+      "hashFileName": "a7c8e9084a128ae87bc569231a6f2cb2.mp3",
+      "targetPage": 71,
+      "duration": 20.121,
+      "position": "right"
+    },
+    {
+      "originalName": "72-73.mp3",
+      "hashFileName": "80179288cc8449119fda7c97df8e296f.mp3",
+      "targetPage": 73,
+      "duration": 34.143,
+      "position": "right"
+    },
+    {
+      "originalName": "74-75.mp3",
+      "hashFileName": "bec773be070fe16d8598aed8a9ae7ea1.mp3",
+      "targetPage": 75,
+      "duration": 30.171,
+      "position": "right"
+    },
+    {
+      "originalName": "76-77.mp3",
+      "hashFileName": "74656dbe146b34c5233dce14f09cce76.mp3",
+      "targetPage": 77,
+      "duration": 32.385,
+      "position": "right"
+    },
+    {
+      "originalName": "78-79.mp3",
+      "hashFileName": "1c4e2c662d36edb963ae8fbe41d078fe.mp3",
+      "targetPage": 79,
+      "duration": 0.603,
+      "position": "right"
+    },
+    {
+      "originalName": "80-81.mp3",
+      "hashFileName": "ef41f85da60adbafc54a46db4b8ef6f3.mp3",
+      "targetPage": 81,
+      "duration": 18.963,
+      "position": "right"
+    },
+    {
+      "originalName": "82-83.mp3",
+      "hashFileName": "cbe7b621d97482cad957b75edef041e3.mp3",
+      "targetPage": 83,
+      "duration": 16.383,
+      "position": "right"
+    },
+    {
+      "originalName": "84-85.mp3",
+      "hashFileName": "6baca917b4baf87a97b57f691ce81c2e.mp3",
+      "targetPage": 85,
+      "duration": 17.337,
+      "position": "right"
+    },
+    {
+      "originalName": "86-87.mp3",
+      "hashFileName": "f0b92d0ab82ecbfc880313a4bebf4bfc.mp3",
+      "targetPage": 87,
+      "duration": 19.101,
+      "position": "right"
+    },
+    {
+      "originalName": "88-89.mp3",
+      "hashFileName": "89139322e339e6e32d91af86c097dca4.mp3",
+      "targetPage": 89,
+      "duration": 20.121,
+      "position": "right"
+    },
+    {
+      "originalName": "90-91.mp3",
+      "hashFileName": "51925502398a8f7ee75a24119e9f164b.mp3",
+      "targetPage": 91,
+      "duration": 0.537,
+      "position": "right"
+    },
+    {
+      "originalName": "92-93.mp3",
+      "hashFileName": "e640cf1eae2eb2b73ac665c8c25d50b1.mp3",
+      "targetPage": 93,
+      "duration": 18.087,
+      "position": "right"
+    },
+    {
+      "originalName": "94-95.mp3",
+      "hashFileName": "ae85f947f76c65cc91d891f85f45c64a.mp3",
+      "targetPage": 95,
+      "duration": 17.337,
+      "position": "right"
+    },
+    {
+      "originalName": "96-97.mp3",
+      "hashFileName": "f337f8c3f38dca615c0bb4c88b057ac8.mp3",
+      "targetPage": 97,
+      "duration": 24.021,
+      "position": "right"
+    },
+    {
+      "originalName": "98-99.mp3",
+      "hashFileName": "c0640c3245e69c26cb67c7f74af67cf4.mp3",
+      "targetPage": 99,
+      "duration": 20.361,
+      "position": "right"
+    },
+    {
+      "originalName": "100-101.mp3",
+      "hashFileName": "0a3a21f08263cac744f9b1401893b481.mp3",
+      "targetPage": 101,
+      "duration": 32.331,
+      "position": "right"
+    },
+    {
+      "originalName": "102-103.mp3",
+      "hashFileName": "2cffe8f55a703aad5829bdca15ccab9a.mp3",
+      "targetPage": 103,
+      "duration": 17.037,
+      "position": "right"
+    },
+    {
+      "originalName": "104-105.mp3",
+      "hashFileName": "e6f5ea95127e91d3ab52045cece90c97.mp3",
+      "targetPage": 105,
+      "duration": 20.385,
+      "position": "right"
+    },
+    {
+      "originalName": "106-107.mp3",
+      "hashFileName": "51182bb6d5f42f1aea759aa91ec93d56.mp3",
+      "targetPage": 107,
+      "duration": 20.517,
+      "position": "right"
+    },
+    {
+      "originalName": "108-109.mp3",
+      "hashFileName": "a6fc5678231f4eaad5cedabaf8b3093f.mp3",
+      "targetPage": 109,
+      "duration": 19.971,
+      "position": "right"
+    },
+    {
+      "originalName": "110-111.mp3",
+      "hashFileName": "6fbfbb2927186e86f664d4f959ebab55.mp3",
+      "targetPage": 111,
+      "duration": 21.165,
+      "position": "right"
+    },
+    {
+      "originalName": "112-113.mp3",
+      "hashFileName": "8a4f174bc067d02695af6c158ef01b11.mp3",
+      "targetPage": 113,
+      "duration": 15.165,
+      "position": "right"
+    },
+    {
+      "originalName": "114-115.mp3",
+      "hashFileName": "612049b7ea75bbd7cf8e56e4ac20535e.mp3",
+      "targetPage": 115,
+      "duration": 31.701,
+      "position": "right"
+    },
+    {
+      "originalName": "116-117.mp3",
+      "hashFileName": "280c4f30d7090d440e27f310f2fddb44.mp3",
+      "targetPage": 117,
+      "duration": 40.659,
+      "position": "right"
+    },
+    {
+      "originalName": "118-119.mp3",
+      "hashFileName": "f9f6a24fecd5bc3756c34bf12960b37a.mp3",
+      "targetPage": 119,
+      "duration": 13.185,
+      "position": "right"
+    },
+    {
+      "originalName": "120-121.mp3",
+      "hashFileName": "e260bf6e3823d32df87663cb458d855a.mp3",
+      "targetPage": 121,
+      "duration": 16.347,
+      "position": "right"
+    },
+    {
+      "originalName": "122-123.mp3",
+      "hashFileName": "8663ece8e7a9c7d2b1b20b208fad2f38.mp3",
+      "targetPage": 123,
+      "duration": 17.139,
+      "position": "right"
+    },
+    {
+      "originalName": "124-125.mp3",
+      "hashFileName": "3c0f6fcef7c9ee224746d3283e3a60fb.mp3",
+      "targetPage": 125,
+      "duration": 19.845,
+      "position": "right"
+    },
+    {
+      "originalName": "126-127.mp3",
+      "hashFileName": "958f92b1743e28589999f5db573342f1.mp3",
+      "targetPage": 127,
+      "duration": 19.785,
+      "position": "right"
+    },
+    {
+      "originalName": "128-129.mp3",
+      "hashFileName": "2360188ab9c013fccab259df1654efb5.mp3",
+      "targetPage": 129,
+      "duration": 20.061,
+      "position": "right"
+    },
+    {
+      "originalName": "130-131.mp3",
+      "hashFileName": "83d9c93cb06324acfc96418091921a88.mp3",
+      "targetPage": 131,
+      "duration": 15.861,
+      "position": "right"
+    },
+    {
+      "originalName": "132-133.mp3",
+      "hashFileName": "27330e5013bfefa32bfb8f600530f797.mp3",
+      "targetPage": 133,
+      "duration": 17.133,
+      "position": "right"
+    },
+    {
+      "originalName": "134-135.mp3",
+      "hashFileName": "46caa1560457a7292b22c36e67e5cda9.mp3",
+      "targetPage": 135,
+      "duration": 16.665,
+      "position": "right"
+    },
+    {
+      "originalName": "136-137.mp3",
+      "hashFileName": "26f15088f8c74ff454f956adb4fdba57.mp3",
+      "targetPage": 137,
+      "duration": 25.035,
+      "position": "right"
+    },
+    {
+      "originalName": "138-139.mp3",
+      "hashFileName": "6a7d995e9b5152138d5d084e081bbdf0.mp3",
+      "targetPage": 139,
+      "duration": 25.425,
+      "position": "right"
+    },
+    {
+      "originalName": "140-141.mp3",
+      "hashFileName": "b56fa1d4d5b5f737f6534de56a6de5f3.mp3",
+      "targetPage": 141,
+      "duration": 20.451,
+      "position": "right"
+    },
+    {
+      "originalName": "142-143.mp3",
+      "hashFileName": "7a2ff24df13e2f0eae6ee7b4aadb2fa5.mp3",
+      "targetPage": 143,
+      "duration": 15.381,
+      "position": "right"
+    },
+    {
+      "originalName": "144-145.mp3",
+      "hashFileName": "2c2308f87f7c3306397e07b292c4bb1d.mp3",
+      "targetPage": 145,
+      "duration": 28.533,
+      "position": "right"
+    },
+    {
+      "originalName": "146-147.mp3",
+      "hashFileName": "948992542dde5d8c6633aa7b1383edc6.mp3",
+      "targetPage": 147,
+      "duration": 19.869,
+      "position": "right"
+    },
+    {
+      "originalName": "148-149.mp3",
+      "hashFileName": "9de18da840d2a9308a5cc5e19b6a99cb.mp3",
+      "targetPage": 149,
+      "duration": 21.159,
+      "position": "right"
+    },
+    {
+      "originalName": "150-151.mp3",
+      "hashFileName": "f742e435b3d40e529675eaf3de995e4f.mp3",
+      "targetPage": 151,
+      "duration": 21.621,
+      "position": "right"
+    },
+    {
+      "originalName": "152-153.mp3",
+      "hashFileName": "539c3182e5c200d57425a6b6075eaa9d.mp3",
+      "targetPage": 153,
+      "duration": 27.933,
+      "position": "right"
+    },
+    {
+      "originalName": "154-155.mp3",
+      "hashFileName": "6b08300a28a2587bd5f8bff94bd87605.mp3",
+      "targetPage": 155,
+      "duration": 21.555,
+      "position": "right"
+    },
+    {
+      "originalName": "156-157.mp3",
+      "hashFileName": "de9b05cba8264ea6bf30844433b1d7f6.mp3",
+      "targetPage": 157,
+      "duration": 23.991,
+      "position": "right"
+    }
+  ]
+}

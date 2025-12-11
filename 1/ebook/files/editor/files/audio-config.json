@@ -1,0 +1,159 @@
+{
+  "version": "1.0",
+  "generated": "2025-12-04T22:41:41.528Z",
+  "playerStyle": {
+    "left": "337px",
+    "top": "36px",
+    "width": "205px",
+    "height": "31px"
+  },
+  "coverPlayerStyle": {
+    "left": "360px",
+    "top": "79px",
+    "width": "205px",
+    "height": "31px"
+  },
+  "skinId": 13,
+  "mappings": [
+    {
+      "originalName": "1.mp3",
+      "hashFileName": "9776f32cbf9e422c06271a896418c046.mp3",
+      "targetPage": 1,
+      "duration": 3.576,
+      "position": "cover"
+    },
+    {
+      "originalName": "2-3.mp3",
+      "hashFileName": "8540eaec23a7fb6cb466b3c9602c72dc.mp3",
+      "targetPage": 3,
+      "duration": 79.776,
+      "position": "right"
+    },
+    {
+      "originalName": "4-5.mp3",
+      "hashFileName": "f44deb8950797302c16e8e85c8ee4f04.mp3",
+      "targetPage": 5,
+      "duration": 215.376,
+      "position": "right"
+    },
+    {
+      "originalName": "6-7.mp3",
+      "hashFileName": "0e5ae159a698548e584a6a6ddce2797d.mp3",
+      "targetPage": 7,
+      "duration": 427.824,
+      "position": "right"
+    },
+    {
+      "originalName": "8-9.mp3",
+      "hashFileName": "abb6303482650d669715bc6d2bc801e5.mp3",
+      "targetPage": 9,
+      "duration": 95.184,
+      "position": "right"
+    },
+    {
+      "originalName": "10-11.mp3",
+      "hashFileName": "580ac3b0d53f0b55a0394cd9bbec4c02.mp3",
+      "targetPage": 11,
+      "duration": 193.584,
+      "position": "right"
+    },
+    {
+      "originalName": "12-13.mp3",
+      "hashFileName": "fbfbe2fa78d49224b269a6c3359966c3.mp3",
+      "targetPage": 13,
+      "duration": 289.512,
+      "position": "right"
+    },
+    {
+      "originalName": "14-15.mp3",
+      "hashFileName": "4c56363e6818aec2b8e4a6813dddebb4.mp3",
+      "targetPage": 15,
+      "duration": 136.272,
+      "position": "right"
+    },
+    {
+      "originalName": "16-17.mp3",
+      "hashFileName": "6ce92bf5e4789f6b5a2543824be34fb9.mp3",
+      "targetPage": 17,
+      "duration": 303,
+      "position": "right"
+    },
+    {
+      "originalName": "18-19.mp3",
+      "hashFileName": "ff1bd8e4bcbcc0a10290ba3c20be9f80.mp3",
+      "targetPage": 19,
+      "duration": 231.72,
+      "position": "right"
+    },
+    {
+      "originalName": "20-21.mp3",
+      "hashFileName": "d427cfdc815f30491a6093c738653a10.mp3",
+      "targetPage": 21,
+      "duration": 191.208,
+      "position": "right"
+    },
+    {
+      "originalName": "22-23.mp3",
+      "hashFileName": "0ae6752e4bfac0e9215aff9ee4ee4fda.mp3",
+      "targetPage": 23,
+      "duration": 267.48,
+      "position": "right"
+    },
+    {
+      "originalName": "24-25.mp3",
+      "hashFileName": "57c940ad59305409e6fbc4ba8fdf6c14.mp3",
+      "targetPage": 25,
+      "duration": 190.824,
+      "position": "right"
+    },
+    {
+      "originalName": "26-27.mp3",
+      "hashFileName": "d3bdcf92ca17e66cfb890f81dc84a94d.mp3",
+      "targetPage": 27,
+      "duration": 186.984,
+      "position": "right"
+    },
+    {
+      "originalName": "28-29.mp3",
+      "hashFileName": "91e845d3240c7095559a03e25573510e.mp3",
+      "targetPage": 29,
+      "duration": 175.512,
+      "position": "right"
+    },
+    {
+      "originalName": "30-31.mp3",
+      "hashFileName": "ae6ce91de10e1de6116c719513dbbcd7.mp3",
+      "targetPage": 31,
+      "duration": 157.416,
+      "position": "right"
+    },
+    {
+      "originalName": "32-33.mp3",
+      "hashFileName": "7891519d655745c49815587bc5d9ff97.mp3",
+      "targetPage": 33,
+      "duration": 333.12,
+      "position": "right"
+    },
+    {
+      "originalName": "34-35.mp3",
+      "hashFileName": "7294f681201262ca8227ffbab240a24e.mp3",
+      "targetPage": 35,
+      "duration": 184.416,
+      "position": "right"
+    },
+    {
+      "originalName": "36-37.mp3",
+      "hashFileName": "5b97f08de35c82d8787251e2cfe1988c.mp3",
+      "targetPage": 37,
+      "duration": 97.608,
+      "position": "right"
+    },
+    {
+      "originalName": "40.mp3",
+      "hashFileName": "5181a79de0181524a053578a13d40f09.mp3",
+      "targetPage": 40,
+      "duration": 21.792,
+      "position": "cover"
+    }
+  ]
+}

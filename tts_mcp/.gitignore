@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+output/*.mp3
+output/*.wav
+output/*.opus
+output/*.aac
+output/*.flac
+output/*.pcm

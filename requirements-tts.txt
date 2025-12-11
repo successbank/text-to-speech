@@ -1,0 +1,9 @@
+# Fish Speech TTS를 위한 Python 패키지
+
+transformers>=4.30.0
+torch>=2.0.0
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# 선택적: GPU 가속을 위한 패키지 (CUDA 사용 시)
+# torch-gpu

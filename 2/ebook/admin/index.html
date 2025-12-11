@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오디오북 관리 페이지</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    header h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    header p {
+      opacity: 0.8;
+      font-size: 14px;
+    }
+    .info-box {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .info-box h2 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #2c3e50;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+    .stat-item {
+      background: #ecf0f1;
+      padding: 15px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .stat-item .value {
+      font-size: 28px;
+      font-weight: bold;
+      color: #3498db;
+    }
+    .stat-item .label {
+      font-size: 12px;
+      color: #7f8c8d;
+      margin-top: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #ecf0f1;
+    }
+    th {
+      background: #3498db;
+      color: white;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    tr:hover {
+      background: #f8f9fa;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-cover {
+      background: #e74c3c;
+      color: white;
+    }
+    .badge-right {
+      background: #27ae60;
+      color: white;
+    }
+    .duration {
+      font-family: 'Courier New', monospace;
+      color: #7f8c8d;
+    }
+    .file-hash {
+      font-family: 'Courier New', monospace;
+      font-size: 11px;
+      color: #95a5a6;
+      max-width: 180px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .actions {
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #2980b9;
+    }
+    .btn-secondary {
+      background: #95a5a6;
+    }
+    .btn-secondary:hover {
+      background: #7f8c8d;
+    }
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .status-ok {
+      background: #27ae60;
+    }
+    .status-error {
+      background: #e74c3c;
+    }
+    .loading {
+      text-align: center;
+      padding: 40px;
+      color: #7f8c8d;
+    }
+    .error {
+      background: #fdf0ed;
+      color: #c0392b;
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+    .success {
+      background: #d4edda;
+      color: #155724;
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+    .add-audio-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
+      gap: 15px;
+      align-items: end;
+      margin-top: 15px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #555;
+    }
+    .form-group input, .form-group select {
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .form-group input:focus, .form-group select:focus {
+      outline: none;
+      border-color: #3498db;
+      box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+    }
+    .btn-add {
+      background: #27ae60;
+      height: 42px;
+    }
+    .btn-add:hover {
+      background: #219a52;
+    }
+    .btn-delete {
+      background: #e74c3c;
+      padding: 6px 12px;
+      font-size: 12px;
+    }
+    .btn-delete:hover {
+      background: #c0392b;
+    }
+    .file-input-wrapper {
+      position: relative;
+    }
+    .file-input-wrapper input[type="file"] {
+      width: 100%;
+    }
+    .drop-zone {
+      border: 2px dashed #3498db;
+      border-radius: 8px;
+      padding: 30px;
+      text-align: center;
+      background: #f8f9fa;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin-top: 15px;
+    }
+    .drop-zone:hover, .drop-zone.dragover {
+      background: #e8f4fc;
+      border-color: #2980b9;
+    }
+    .drop-zone p {
+      margin: 0;
+      color: #7f8c8d;
+    }
+    .drop-zone .icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .pending-files {
+      margin-top: 15px;
+    }
+    .pending-file {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 10px 15px;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .pending-file .file-name {
+      flex: 1;
+      font-weight: 500;
+    }
+    .pending-file input {
+      width: 80px;
+      padding: 6px 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .pending-file select {
+      padding: 6px 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .pending-file .btn-remove {
+      background: #e74c3c;
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .keyboard-hint {
+      background: #fff3cd;
+      border: 1px solid #ffc107;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+    .keyboard-hint kbd {
+      background: #333;
+      color: white;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>오디오북 관리 페이지</h1>
+      <p>FlipHTML5 오디오 플레이어 설정 관리 (개발용 - 납품 시 제외)</p>
+    </header>
+
+    <div class="keyboard-hint">
+      <strong>키보드 단축키:</strong> 플립북에서 <kbd>1</kbd> 키를 누르면 현재 페이지의 오디오를 재생/일시정지 할 수 있습니다.
+    </div>
+
+    <div id="content">
+      <div class="loading">설정 파일을 로드하는 중...</div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var configUrl = '../files/editor/files/audio-config.json';
+      var currentConfig = null;
+      var pendingFiles = [];
+
+      function formatDuration(seconds) {
+        var mins = Math.floor(seconds / 60);
+        var secs = Math.floor(seconds % 60);
+        return mins + ':' + (secs < 10 ? '0' : '') + secs;
+      }
+
+      function getTotalDuration(mappings) {
+        return mappings.reduce(function(sum, m) { return sum + m.duration; }, 0);
+      }
+
+      // MD5 해시 생성 (간단한 구현)
+      function generateHash(str) {
+        var hash = 0;
+        for (var i = 0; i < str.length; i++) {
+          var char = str.charCodeAt(i);
+          hash = ((hash << 5) - hash) + char;
+          hash = hash & hash;
+        }
+        var result = Math.abs(hash).toString(16);
+        while (result.length < 32) {
+          result = result + Math.abs(hash + result.length).toString(16);
+        }
+        return result.substring(0, 32);
+      }
+
+      // 파일에서 페이지 번호 추출 (예: "38-39.mp3" -> 39)
+      function extractTargetPage(filename) {
+        var match = filename.match(/^(\d+)(?:-(\d+))?\.mp3$/i);
+        if (match) {
+          return match[2] ? parseInt(match[2]) : parseInt(match[1]);
+        }
+        return null;
+      }
+
+      // 위치 결정 (1페이지 또는 마지막 단일 페이지는 cover)
+      function determinePosition(filename, targetPage) {
+        var match = filename.match(/^(\d+)(?:-(\d+))?\.mp3$/i);
+        if (match && !match[2]) {
+          // 단일 페이지 (예: 1.mp3, 40.mp3)
+          return 'cover';
+        }
+        return 'right';
+      }
+
+      // 오디오 파일 duration 가져오기
+      function getAudioDuration(file) {
+        return new Promise(function(resolve) {
+          var audio = new Audio();
+          audio.onloadedmetadata = function() {
+            resolve(audio.duration);
+          };
+          audio.onerror = function() {
+            resolve(0);
+          };
+          audio.src = URL.createObjectURL(file);
+        });
+      }
+
+      // 설정 파일 저장 (다운로드)
+      function downloadConfig() {
+        var dataStr = JSON.stringify(currentConfig, null, 2);
+        var dataBlob = new Blob([dataStr], { type: 'application/json' });
+        var url = URL.createObjectURL(dataBlob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'audio-config.json';
+        a.click();
+        URL.revokeObjectURL(url);
+      }
+
+      // 오디오 파일 다운로드 (해시 이름으로)
+      function downloadAudioFile(file, hashName) {
+        var url = URL.createObjectURL(file);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = hashName;
+        a.click();
+        URL.revokeObjectURL(url);
+      }
+
+      function renderPendingFiles() {
+        var container = document.getElementById('pending-files');
+        if (!container) return;
+
+        if (pendingFiles.length === 0) {
+          container.innerHTML = '';
+          return;
+        }
+
+        var html = '<h3 style="margin-bottom: 10px;">추가할 파일 목록</h3>';
+        pendingFiles.forEach(function(item, index) {
+          html += '<div class="pending-file" data-index="' + index + '">';
+          html += '<span class="file-name">' + item.file.name + '</span>';
+          html += '<label>페이지: <input type="number" class="target-page" value="' + item.targetPage + '" min="1"></label>';
+          html += '<label>위치: <select class="position">';
+          html += '<option value="right"' + (item.position === 'right' ? ' selected' : '') + '>우측(내지)</option>';
+          html += '<option value="cover"' + (item.position === 'cover' ? ' selected' : '') + '>표지</option>';
+          html += '</select></label>';
+          html += '<span class="duration">' + formatDuration(item.duration) + '</span>';
+          html += '<button class="btn-remove" onclick="window.removePendingFile(' + index + ')">삭제</button>';
+          html += '</div>';
+        });
+
+        html += '<div style="margin-top: 15px;">';
+        html += '<button class="btn btn-add" onclick="window.applyPendingFiles()">오디오 추가 적용</button> ';
+        html += '<button class="btn btn-secondary" onclick="window.clearPendingFiles()">취소</button>';
+        html += '</div>';
+
+        container.innerHTML = html;
+
+        // 이벤트 리스너 추가
+        container.querySelectorAll('.target-page').forEach(function(input, idx) {
+          input.onchange = function() {
+            pendingFiles[idx].targetPage = parseInt(this.value) || 1;
+          };
+        });
+        container.querySelectorAll('.position').forEach(function(select, idx) {
+          select.onchange = function() {
+            pendingFiles[idx].position = this.value;
+          };
+        });
+      }
+
+      window.removePendingFile = function(index) {
+        pendingFiles.splice(index, 1);
+        renderPendingFiles();
+      };
+
+      window.clearPendingFiles = function() {
+        pendingFiles = [];
+        renderPendingFiles();
+      };
+
+      window.applyPendingFiles = async function() {
+        if (pendingFiles.length === 0) return;
+
+        var message = document.getElementById('message');
+        message.innerHTML = '<div class="loading">처리 중...</div>';
+
+        for (var i = 0; i < pendingFiles.length; i++) {
+          var item = pendingFiles[i];
+          var hashName = generateHash(item.file.name + Date.now() + i) + '.mp3';
+
+          var newMapping = {
+            originalName: item.file.name,
+            hashFileName: hashName,
+            targetPage: item.targetPage,
+            duration: item.duration,
+            position: item.position
+          };
+
+          currentConfig.mappings.push(newMapping);
+
+          // 해시 이름으로 파일 다운로드
+          downloadAudioFile(item.file, hashName);
+        }
+
+        // 페이지 순서로 정렬
+        currentConfig.mappings.sort(function(a, b) {
+          return a.targetPage - b.targetPage;
+        });
+
+        // 설정 업데이트
+        currentConfig.generated = new Date().toISOString();
+
+        // 설정 파일 다운로드
+        downloadConfig();
+
+        message.innerHTML = '<div class="success"><strong>완료!</strong> ' + pendingFiles.length + '개의 오디오 파일이 추가되었습니다.<br>' +
+          '다운로드된 파일들을 <code>files/editor/files/extfile/</code> 폴더에 복사하고,<br>' +
+          '<code>audio-config.json</code>을 <code>files/editor/files/</code> 폴더에 덮어쓰세요.</div>';
+
+        pendingFiles = [];
+        renderPendingFiles();
+        renderConfig(currentConfig);
+      };
+
+      window.deleteMapping = function(index) {
+        if (!confirm('이 오디오 매핑을 삭제하시겠습니까?\n\n' + currentConfig.mappings[index].originalName)) {
+          return;
+        }
+
+        var deleted = currentConfig.mappings.splice(index, 1)[0];
+        currentConfig.generated = new Date().toISOString();
+
+        downloadConfig();
+
+        var message = document.getElementById('message');
+        message.innerHTML = '<div class="success"><strong>삭제됨:</strong> ' + deleted.originalName + '<br>' +
+          '새 설정 파일이 다운로드되었습니다. <code>files/editor/files/</code> 폴더에 덮어쓰세요.<br>' +
+          '해시 파일 <code>' + deleted.hashFileName + '</code>도 extfile 폴더에서 삭제하세요.</div>';
+
+        renderConfig(currentConfig);
+      };
+
+      async function handleFiles(files) {
+        for (var i = 0; i < files.length; i++) {
+          var file = files[i];
+          if (!file.name.toLowerCase().endsWith('.mp3')) {
+            continue;
+          }
+
+          var targetPage = extractTargetPage(file.name);
+          var position = determinePosition(file.name, targetPage);
+          var duration = await getAudioDuration(file);
+
+          pendingFiles.push({
+            file: file,
+            targetPage: targetPage || 1,
+            position: position,
+            duration: duration
+          });
+        }
+
+        renderPendingFiles();
+      }
+
+      function renderConfig(config) {
+        currentConfig = config;
+        var totalDuration = getTotalDuration(config.mappings);
+        var coverCount = config.mappings.filter(function(m) { return m.position === 'cover'; }).length;
+        var rightCount = config.mappings.filter(function(m) { return m.position === 'right'; }).length;
+
+        var html = '';
+
+        // 메시지 영역
+        html += '<div id="message"></div>';
+
+        // 오디오 추가 섹션
+        html += '<div class="info-box">';
+        html += '<h2>오디오 추가</h2>';
+        html += '<p>MP3 파일을 드래그하거나 클릭하여 선택하세요. 파일명에서 자동으로 페이지 번호를 인식합니다. (예: 38-39.mp3 → 39페이지)</p>';
+        html += '<div class="drop-zone" id="drop-zone">';
+        html += '<div class="icon">📁</div>';
+        html += '<p>MP3 파일을 여기에 드래그하거나 클릭하여 선택</p>';
+        html += '<input type="file" id="file-input" accept=".mp3" multiple style="display:none">';
+        html += '</div>';
+        html += '<div id="pending-files" class="pending-files"></div>';
+        html += '</div>';
+
+        // 통계 정보
+        html += '<div class="info-box">';
+        html += '<h2>통계</h2>';
+        html += '<div class="stats">';
+        html += '<div class="stat-item"><div class="value">' + config.mappings.length + '</div><div class="label">총 오디오 파일</div></div>';
+        html += '<div class="stat-item"><div class="value">' + formatDuration(totalDuration) + '</div><div class="label">총 재생 시간</div></div>';
+        html += '<div class="stat-item"><div class="value">' + coverCount + '</div><div class="label">표지 오디오</div></div>';
+        html += '<div class="stat-item"><div class="value">' + rightCount + '</div><div class="label">내지 오디오</div></div>';
+        html += '</div>';
+        html += '</div>';
+
+        // 설정 정보
+        html += '<div class="info-box">';
+        html += '<h2>플레이어 설정</h2>';
+        html += '<p><strong>스킨 ID:</strong> ' + config.skinId + '</p>';
+        html += '<p><strong>내지 위치:</strong> left: ' + config.playerStyle.left + ', top: ' + config.playerStyle.top + '</p>';
+        html += '<p><strong>표지 위치:</strong> left: ' + config.coverPlayerStyle.left + ', top: ' + config.coverPlayerStyle.top + '</p>';
+        html += '<p><strong>생성일:</strong> ' + new Date(config.generated).toLocaleString('ko-KR') + '</p>';
+        html += '</div>';
+
+        // 매핑 테이블
+        html += '<div class="info-box">';
+        html += '<h2>오디오 매핑 목록</h2>';
+        html += '<table>';
+        html += '<thead><tr>';
+        html += '<th>#</th>';
+        html += '<th>원본 파일</th>';
+        html += '<th>대상 페이지</th>';
+        html += '<th>위치</th>';
+        html += '<th>재생 시간</th>';
+        html += '<th>해시 파일명</th>';
+        html += '<th>관리</th>';
+        html += '</tr></thead>';
+        html += '<tbody>';
+
+        config.mappings.forEach(function(mapping, index) {
+          html += '<tr>';
+          html += '<td>' + (index + 1) + '</td>';
+          html += '<td><strong>' + mapping.originalName + '</strong></td>';
+          html += '<td>' + mapping.targetPage + 'p</td>';
+          html += '<td><span class="badge badge-' + mapping.position + '">' + (mapping.position === 'cover' ? '표지' : '우측') + '</span></td>';
+          html += '<td class="duration">' + formatDuration(mapping.duration) + '</td>';
+          html += '<td class="file-hash" title="' + mapping.hashFileName + '">' + mapping.hashFileName + '</td>';
+          html += '<td><button class="btn btn-delete" onclick="window.deleteMapping(' + index + ')">삭제</button></td>';
+          html += '</tr>';
+        });
+
+        html += '</tbody></table>';
+        html += '</div>';
+
+        // 액션 버튼
+        html += '<div class="actions">';
+        html += '<a href="../index.html" class="btn">플립북 열기</a> ';
+        html += '<button class="btn btn-secondary" onclick="window.downloadCurrentConfig()">설정 다운로드</button> ';
+        html += '<button class="btn btn-secondary" onclick="location.reload()">새로고침</button>';
+        html += '</div>';
+
+        document.getElementById('content').innerHTML = html;
+
+        // 드래그 앤 드롭 이벤트 설정
+        var dropZone = document.getElementById('drop-zone');
+        var fileInput = document.getElementById('file-input');
+
+        dropZone.onclick = function() {
+          fileInput.click();
+        };
+
+        fileInput.onchange = function(e) {
+          handleFiles(e.target.files);
+        };
+
+        dropZone.ondragover = function(e) {
+          e.preventDefault();
+          dropZone.classList.add('dragover');
+        };
+
+        dropZone.ondragleave = function() {
+          dropZone.classList.remove('dragover');
+        };
+
+        dropZone.ondrop = function(e) {
+          e.preventDefault();
+          dropZone.classList.remove('dragover');
+          handleFiles(e.dataTransfer.files);
+        };
+      }
+
+      window.downloadCurrentConfig = function() {
+        downloadConfig();
+      };
+
+      function renderError(message) {
+        document.getElementById('content').innerHTML = '<div class="error"><strong>오류:</strong> ' + message + '</div>';
+      }
+
+      // 설정 로드
+      var xhr = new XMLHttpRequest();
+      xhr.open('GET', configUrl, true);
+      xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+          if (xhr.status === 200) {
+            try {
+              var config = JSON.parse(xhr.responseText);
+              renderConfig(config);
+            } catch (e) {
+              renderError('설정 파일 파싱 실패: ' + e.message);
+            }
+          } else {
+            renderError('설정 파일 로드 실패 (HTTP ' + xhr.status + ')');
+          }
+        }
+      };
+      xhr.send();
+    })();
+  </script>
+</body>
+</html>
